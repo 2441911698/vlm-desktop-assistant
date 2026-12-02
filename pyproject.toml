@@ -1,0 +1,19 @@
+[project]
+name = "vlm-desktop-assistant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "李毅天", email = "2441911698@qq.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "torch>=2.15.0",
+]
+
+[project.scripts]
+vlm-desktop-assistant = "vlm_desktop_assistant:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
